@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+.venv/
+venv/
+
+# Generated experiment artifacts
+data/raw/
+data/videos/
+data/answers/
+data/manifests/
+data/r_values/
+data/counterfactual_videos/
+outputs/
+logs/
+*.log
+
+# Model/cache artifacts
+.cache/
+.hf_cache/
+checkpoints/
+weights/
